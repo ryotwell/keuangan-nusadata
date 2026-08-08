@@ -1,0 +1,23 @@
+# Jangan ikut disalin ke image (percepat build & perkecil konteks)
+**/node_modules
+client/dist
+server/public
+
+# File database & log lokal — TIDAK boleh masuk image
+**/*.db
+**/*.db-shm
+**/*.db-wal
+**/*.log
+
+# Docker & git
+Dockerfile
+.dockerignore
+docker-compose*.yml
+.git
+.gitignore
+
+# Lain-lain
+.DS_Store
+.env
+.claude
+README.md

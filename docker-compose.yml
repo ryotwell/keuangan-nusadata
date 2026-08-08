@@ -1,0 +1,28 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: nusadata-keuangan
+    container_name: nusadata-keuangan
+    restart: unless-stopped
+    ports:
+      # host:container -> akses aplikasi di http://localhost:3001
+      - "3001:3001"
+    environment:
+      NODE_ENV: production
+      PORT: "3001"
+      DB_PATH: /data/nusadata.db
+      # Kredensial admin pertama. Isi ADMIN_USERNAME/ADMIN_PASSWORD di file .env
+      # atau shell sebelum `docker compose up`. Kalau kosong -> admin / admin123.
+      # CATATAN: hanya dipakai saat DB masih kosong (run pertama). Setelah akun admin
+      # ada di volume, mengubah nilai ini TIDAK mengganti password — ganti lewat menu
+      # aplikasi (Ganti Password) atau reset volume nusadata-db.
+      ADMIN_USERNAME: ${ADMIN_USERNAME:-admin}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-admin123}
+    volumes:
+      # Simpan database SQLite di volume agar data tetap ada walau container dibuat ulang
+      - nusadata-db:/data
+
+volumes:
+  nusadata-db:
