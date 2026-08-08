@@ -32,7 +32,7 @@ export default function Laporan() {
 
   const exportCSV = () => {
     if (!pl) return;
-    const rows = [["LAPORAN KEUANGAN - PT NUSA DATA KONEKSI USAHA"], [], ["PEMASUKAN"], ["Kategori", "Jumlah"]];
+    const rows = [["LAPORAN KEUANGAN - PT Nusa Data Koneksi"], [], ["PEMASUKAN"], ["Kategori", "Jumlah"]];
     pl.income.forEach((r) => rows.push([r.category || "Tanpa Kategori", r.total]));
     rows.push(["Total Pemasukan", pl.total_income], [], ["PENGELUARAN"], ["Kategori", "Jumlah"]);
     pl.expense.forEach((r) => rows.push([r.category || "Tanpa Kategori", r.total]));
@@ -58,7 +58,7 @@ export default function Laporan() {
       <div className="page-header">
         <div>
           <h2>Laporan Keuangan</h2>
-          <p>Laba rugi & arus kas PT Nusa Data Koneksi Usaha</p>
+          <p>Laba rugi & arus kas PT Nusa Data Koneksi</p>
         </div>
         <div style={{ display: "flex", gap: 8 }}>
           <button className="btn btn-ghost" onClick={() => window.print()}>🖨️ Cetak</button>

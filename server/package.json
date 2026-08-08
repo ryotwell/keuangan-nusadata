@@ -1,7 +1,7 @@
 {
   "name": "nusadata-server",
   "version": "1.0.0",
-  "description": "Backend keuangan PT Nusa Data Koneksi Usaha (WiFi/ISP)",
+  "description": "Backend keuangan PT Nusa Data Koneksi (WiFi/ISP)",
   "type": "module",
   "main": "index.js",
   "scripts": {

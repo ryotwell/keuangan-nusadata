@@ -58,7 +58,7 @@ if (fs.existsSync(path.join(clientDir, "index.html"))) {
   });
 } else {
   app.get("/", (req, res) => {
-    res.json({ message: "API Keuangan PT Nusa Data Koneksi Usaha" });
+    res.json({ message: "API Keuangan PT Nusa Data Koneksi" });
   });
 }
 

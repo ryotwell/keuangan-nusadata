@@ -1,4 +1,4 @@
-# 💰 Sistem Keuangan PT Nusa Data Koneksi Usaha
+# 💰 Sistem Keuangan PT Nusa Data Koneksi
 
 Aplikasi keuangan lengkap untuk bisnis penyedia layanan WiFi/ISP, dibangun dengan **React + Node.js + SQLite**.
 
@@ -309,7 +309,7 @@ Edit variabel CSS di `client/src/index.css`:
 
 ## 📝 Lisensi
 
-© 2026 PT Nusa Data Koneksi Usaha. Aplikasi ini dibuat untuk kebutuhan internal.
+© 2026 PT Nusa Data Koneksi. Aplikasi ini dibuat untuk kebutuhan internal.
 
 ---
 

@@ -29,7 +29,7 @@ export default function Login() {
       <form className="login-card" onSubmit={submit}>
         <div className="login-brand">
           <img src={logo} alt="Logo SATAK" className="login-logo" />
-          <h1>PT Nusa Data Koneksi Usaha</h1>
+          <h1>PT Nusa Data Koneksi</h1>
           <span>Sistem Keuangan WiFi · Login Admin</span>
         </div>
 
@@ -68,7 +68,7 @@ export default function Login() {
           {loading ? "Memproses..." : "Masuk"}
         </button>
 
-        <p className="login-footer">© 2026 PT Nusa Data Koneksi Usaha · v1.0.0<br />
+        <p className="login-footer">© 2026 PT Nusa Data Koneksi · v1.0.0<br />
           <Link to="/portal" className="portal-link">Masuk sebagai Pelanggan →</Link>
         </p>
       </form>

@@ -1,7 +1,7 @@
 {
   "name": "SATAK — Konek Terus",
   "short_name": "SATAK",
-  "description": "Aplikasi keuangan & manajemen pelanggan PT Nusa Data Koneksi Usaha — tagihan, pembayaran, dan portal pelanggan.",
+  "description": "Aplikasi keuangan & manajemen pelanggan PT Nusa Data Koneksi — tagihan, pembayaran, dan portal pelanggan.",
   "lang": "id",
   "dir": "ltr",
   "start_url": "/",

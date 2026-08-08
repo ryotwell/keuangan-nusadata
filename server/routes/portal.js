@@ -27,7 +27,7 @@ const PAYMENT_INFO = {
     { key: "cash", label: "Tunai ke Kantor" }
   ],
   accounts: [
-    { bank: "BCA", number: "1234567890", holder: "PT Nusa Data Koneksi Usaha" },
+    { bank: "BCA", number: "1234567890", holder: "PT Nusa Data Koneksi" },
     { bank: "DANA / OVO / GoPay", number: "0812-3456-7890", holder: "Nusa Data" }
   ],
   note: "Setelah transfer, isi form konfirmasi pembayaran. Admin akan memverifikasi maksimal 1x24 jam."

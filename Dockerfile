@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # ============================================================
-# Aplikasi Keuangan PT Nusa Data Koneksi Usaha
+# Aplikasi Keuangan PT Nusa Data Koneksi
 # Satu image: frontend (React/Vite) di-build lalu disajikan
 # oleh backend (Express + node:sqlite) di port 3001.
 # ============================================================
